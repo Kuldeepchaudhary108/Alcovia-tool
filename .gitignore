@@ -1,4 +1,2 @@
 node_modules/
 .env
-data/runtime-state.json
-data/actions_log.jsonl
